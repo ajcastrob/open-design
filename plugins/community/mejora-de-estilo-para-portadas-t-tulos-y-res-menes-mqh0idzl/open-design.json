@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "mejora-de-estilo-para-portadas-t-tulos-y-res-menes-mqh0idzl",
+  "title": "Mejora de estilo para portadas, títulos y resúmenes",
+  "version": "0.1.0",
+  "description": "**Session ID:** ses_135de4063ffeRO5VTV8Ykt66o9 **Created:** 6/15/2026, 2:14:29 AM **Updated:** 6/15/2026, 2:18:21 AM",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

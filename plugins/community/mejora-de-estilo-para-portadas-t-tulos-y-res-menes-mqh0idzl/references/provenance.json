@@ -1,0 +1,19 @@
+{
+  "candidateId": "69b53dce-65da-486b-acaa-80f462a61a55",
+  "projectId": "4da20904-6ac2-47b5-9ddd-ea9d67b1a83b",
+  "runId": "b19361ca-af2e-45cc-b03e-8d1ab60baea6",
+  "conversationId": "7f2821f5-b744-4b80-85c8-1622e374f140",
+  "provenance": {
+    "summary": "Detected from mqh0fpjg-session-ses_135d.md after a successful run.",
+    "detectedAt": 1781636716490
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqh0fpjg-session-ses_135d.md",
+      "label": "mqh0fpjg-session-ses_135d.md",
+      "size": 72464,
+      "copied": true
+    }
+  ]
+}
